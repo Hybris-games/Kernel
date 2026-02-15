@@ -1,0 +1,24 @@
+
+[package]
+name = "kernel"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tonic = "0.14.3"
+prost = "0.14.3"
+tokio = { version = "1", features = ["full"] }
+futures = "0.3"
+async-trait = "0.1"
+uuid = { version = "1.0", features = ["v4"] }
+ring = "0.17.14"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+log = "0.4"
+env_logger = "0.9"
+thiserror = "2.0.18"
+chrono = "0.4"
+hex = "0.4"
+sync = "*"
+
+[build-dependencies]
